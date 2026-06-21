@@ -10,3 +10,6 @@ Choose a preset for common use cases or configure your own custom input sanitiza
 
 # Screenshot
 ![App Screenshot](/src/assets/safe-paste-screenshot.png)
+
+# Demo
+https://ccavanaugh18.github.io/safe-paste/
