@@ -44,7 +44,7 @@ export default function App() {
         <div className="relative min-h-screen text-slate-950 flex items-center justify-center p-6">
             <div className="w-full max-w-[1600px]">
                 <div className="absolute top-12 left-12">
-                    <img src="/safe-paste-logo.png" alt="PasteSafe Logo" className="h-15 w-auto" />
+                    <img src="/src/assets/safe-paste-logo.png" alt="PasteSafe Logo" className="h-15 w-auto" />
                 </div>
                 <div className="grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-8 pt-16">
                     <ConfigPanel
