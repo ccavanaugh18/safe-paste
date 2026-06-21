@@ -1,0 +1,14 @@
+src/
+├─ main.tsx                  # Entry point
+├─ App.tsx                   # Orchestrates state and layout
+├─ components/               # UI components
+│   ├─ ConfigPanel.tsx
+│   ├─ InputPanel.tsx
+│   └─ OutputPanel.tsx
+├─ config/
+│   └─ config.ts             # Config types & default values
+├─ transformations/          # Transformation functions & presets
+│   ├─ htmlTransformations.ts
+│   └─ presets.ts
+├─ utils/
+│   └─ applyTransformations.ts # Orchestrates transformations based on config
